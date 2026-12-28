@@ -28,3 +28,11 @@
 - Document experiments
 
 *Logged on 2026-12-27 (round 3).*
+
+## Reading list
+
+- Git internals
+- HTTP and REST patterns
+- Python packaging
+
+*Logged on 2026-12-28 (round 4).*
