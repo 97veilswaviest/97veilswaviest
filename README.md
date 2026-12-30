@@ -36,3 +36,11 @@
 - Python packaging
 
 *Logged on 2026-12-28 (round 4).*
+
+## Side project ideas
+
+- CLI habit tracker
+- Markdown note indexer
+- Small JSON formatter
+
+*Logged on 2026-12-30 (round 5).*
