@@ -44,3 +44,11 @@
 - Small JSON formatter
 
 *Logged on 2026-12-30 (round 5).*
+
+## What I'm working on
+
+- Building small, practical scripts
+- Learning from open source code
+- Keeping notes on tools I use
+
+*Logged on 2026-12-31 (round 6).*
